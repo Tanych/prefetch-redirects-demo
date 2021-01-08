@@ -1,12 +1,8 @@
-# Address form best practices
+# Federated Learning of Cohorts (FLoC) demo
 
-Best practices for address form elements and element attributes.
+Simple demo of the FLoC APIs, one of the [Privacy Sandbox](https://web.dev/digging-into-the-privacy-sandbox/) proposals.
 
-
-This example uses a single **Address** textarea with `autocomplete="street-address"`. 
-
-[address-line.glitch.me](https://address-line.glitch.me) is the same, but with 
-**Address line 1** and **Address line 2** inputs.
+See [What is Federated Learning of Cohorts (FLoC)?](web.dev/floc) for more information.
 
 
 
@@ -22,7 +18,7 @@ For more information see [Payment and address form best practices](https://web.d
 
 # License
 
-Copyright 2020 Google, Inc.
+Copyright 2021 Google, Inc.
 
 Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at
 
