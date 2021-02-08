@@ -3,8 +3,11 @@ SPDX-License-Identifier: Apache-2.0 */
 
 const cohortNameSpan = document.getElementById('cohort-name');
 
-const cohortName = document.interestCohort {}
-  cohortName = await document.interestCohort();
-} 
+async function getCohortName() {
+  await document.interestCohort();
+}
+
+const cohortName = document.interestCohort ? getCohortName() : 
+  'not implemented by this browser'; 
 // cohortName = 'foo';
 cohortNameSpan.textContent = cohortName;
