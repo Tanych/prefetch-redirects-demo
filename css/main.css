@@ -1,4 +1,4 @@
-/* Copyright 2020 Google LLC.
+/* Copyright 2021 Google LLC.
 SPDX-License-Identifier: Apache-2.0 */
 
 :root {
@@ -37,7 +37,7 @@ p#find-out-more {
   padding: 10px 0 0 0;
 }
 
-span#cohort-name {
+span#cohort-id {
   color: red;
   font-weight: bold;
 }

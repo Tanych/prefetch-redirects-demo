@@ -1,13 +1,15 @@
-/* Copyright 2020 Google LLC.
+/* Copyright 2021 Google LLC.
 SPDX-License-Identifier: Apache-2.0 */
 
-const cohortNameSpan = document.getElementById('cohort-name');
+const cohortIdSpan = document.getElementById('cohort-id');
 
-async function getCohortName() {
-  await document.interestCohort();
+async function getCohortId() {
+  const interestCohort = await document.interestCohort();
+  console.log(interestCohort.id);
+  return interestCohort.id;
 }
 
-const cohortName = document.interestCohort ? getCohortName() : 
+const cohortId = document.interestCohort ? getCohortId().id : 
   'not implemented by this browser'; 
-// cohortName = 'foo';
-cohortNameSpan.textContent = cohortName;
+
+cohortIdSpan.textContent = cohortId;
