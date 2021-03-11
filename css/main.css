@@ -45,7 +45,7 @@ pre {
   padding: 0 0 60px 0;
 }
 
-span#cohort-id {
+#cohort-id, #cohort-version {
   color: darkgreen;
   font-weight: bold;
 }
