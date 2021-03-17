@@ -5,14 +5,19 @@ const cohortIdSpan = document.getElementById('cohort-id');
 const cohortVersionSpan = document.getElementById('cohort-version');
 
 async function getCohortId() {
-  if (document.interestCohort) {
-    const interestCohort = await document.interestCohort();
-    console.log('document.interestCohort():', interestCohort);
-    cohortIdSpan.textContent = interestCohort.id;
-    cohortVersionSpan.textContent = interestCohort.version;
-  } else {
-     cohortIdSpan.textContent = cohortVersionSpan.textContent = 
-       'not supported by this browser';
+  try {
+    if (document.interestCohort) {
+      const interestCohort = await document.interestCohort();
+      console.log('document.interestCohort():', interestCohort);
+      cohortIdSpan.textContent = interestCohort.id;
+      cohortVersionSpan.textContent = interestCohort.version;
+    } else {
+       cohortIdSpan.textContent = cohortVersionSpan.textContent = 
+         'not supported by this browser';
+    }
+  } catch {
+    cohortIdSpan.textContent = cohortVersionSpan.textContent = 
+         'disallowed by browser settings';
   }
 }
 
