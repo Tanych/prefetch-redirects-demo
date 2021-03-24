@@ -21,4 +21,4 @@ async function getCohortId() {
   }
 }
 
-getCohortId();
+setTimeout(getCohortId, 100);
