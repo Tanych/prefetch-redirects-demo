@@ -17,6 +17,7 @@ async function getCohortId() {
        cohortIdSpan.textContent = cohortVersionSpan.textContent = 
          'not supported by this browser';
     }
+    clearInterval(intervalID);
   } catch(error) {
     ++numTries;
     if (numTries > 50) {
@@ -26,4 +27,4 @@ async function getCohortId() {
   }
 }
 
-const setInterval(getCohortId, 100);
+const intervalID = setInterval(getCohortId, 100);
