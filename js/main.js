@@ -4,6 +4,8 @@ SPDX-License-Identifier: Apache-2.0 */
 const cohortIdSpan = document.getElementById('cohort-id');
 const cohortVersionSpan = document.getElementById('cohort-version');
 
+let numTries = 0;
+
 async function getCohortId() {
   try {
     if (document.interestCohort) {
@@ -16,10 +18,12 @@ async function getCohortId() {
          'not supported by this browser';
     }
   } catch(error) {
-    cohortIdSpan.textContent = cohortVersionSpan.textContent = 
-         'disallowed by browser settings';
-    console.log(error);
+    ++numTries;
+    if (numTries > 50) {
+      cohortIdSpan.textContent = cohortVersionSpan.textContent = 'not available';
+      console.log(error);
+    }
   }
 }
 
-setTimeout(getCohortId, 0);
+const setInterval(getCohortId, 100);
