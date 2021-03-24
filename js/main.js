@@ -15,9 +15,10 @@ async function getCohortId() {
        cohortIdSpan.textContent = cohortVersionSpan.textContent = 
          'not supported by this browser';
     }
-  } catch {
+  } catch(error) {
     cohortIdSpan.textContent = cohortVersionSpan.textContent = 
          'disallowed by browser settings';
+    console.log(error);
   }
 }
 
