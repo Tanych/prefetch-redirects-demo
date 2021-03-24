@@ -21,7 +21,7 @@ async function getCohortId() {
   } catch(error) {
     ++numTries;
     if (numTries > 50) {
-      cohortIdSpan.textContent = cohortVersionSpan.textContent = 'not available';
+      cohortIdSpan.textContent = cohortVersionSpan.textContent = 'not available.';
       console.log(error);
     }
   }
