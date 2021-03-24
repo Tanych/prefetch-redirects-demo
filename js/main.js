@@ -9,8 +9,8 @@ async function getCohortId() {
     if (document.interestCohort) {
       const interestCohort = await document.interestCohort();
       console.log('document.interestCohort():', interestCohort);
-      cohortIdSpan.textContent = interestCohort.id;
-      cohortVersionSpan.textContent = interestCohort.version;
+      cohortIdSpan.textContent = interestCohort.id + ".";
+      cohortVersionSpan.textContent = interestCohort.version + ".";
     } else {
        cohortIdSpan.textContent = cohortVersionSpan.textContent = 
          'not supported by this browser';
@@ -21,4 +21,4 @@ async function getCohortId() {
   }
 }
 
-setTimeout(getCohortId, 100);
+setTimeout(getCohortId, 4000);
