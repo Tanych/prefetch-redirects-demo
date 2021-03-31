@@ -25,7 +25,7 @@ async function getCohortId() {
   } catch(error) {
     console.log(error);
     ++numTries;
-    if (numTries > 10) {
+    if (numTries > 50) {
       cohortIdEl.textContent = cohortVersionEl.textContent = 'not available.';
       clearInterval(intervalID);
     }
