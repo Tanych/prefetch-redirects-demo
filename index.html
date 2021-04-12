@@ -9,6 +9,9 @@ SPDX-License-Identifier: Apache-2.0 -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+    <meta http-equiv="origin-trial" content="AnQAa+uudTrMiqy0/XRpOyGD9+1P1giQjrAWmPiXNjjzPGt7Tg1pjYGKR4+Do80oKP3ltWfkHhxF3Aq317+8gw0AAABheyJvcmlnaW4iOiJodHRwczovL2Zsb2Mtb3QtbWV0YS5nbGl0Y2gubWU6NDQzIiwiZmVhdHVyZSI6IkludGVyZXN0Q29ob3J0QVBJIiwiZXhwaXJ5IjoxNjI2MjIwNzk5fQ==">
+    
     <link rel="stylesheet" href="css/main.css">
     <script src="js/main.js" defer></script>
   </head>
@@ -17,17 +20,19 @@ SPDX-License-Identifier: Apache-2.0 -->
 
     <main>
     
-      <h1>FLoC demo<br><strong>Origin trial meta tag version</strong></h1>
+      <h1>FLoC demo<br><strong>Using origin trial token in meta tag</strong></h1>
       
       <p>This demo includes a token in a meta tag to enable inclusion in the <a href="https://developer.chrome.com/blog/floc/">FLoC origin trial</a>, which is running from <a href="https://developer.chrome.com/origintrials/#/view_trial/213920982300098561">Chrome 89 to 91.</a></p>
     
-      <p><strong>Your browser may not make FLoC available</strong>. The FLoC origin trial is taking place with a <a href="https://blog.google/products/chrome/privacy-sustainability-and-the-importance-of-and/#jump-content:~:text=The%20initial%20testing%20of%20FLoC">small percentage of users, and only in certain geographical regions</a>. Your browser may not be included.</p>
+      <p>Be aware that the FLoC origin trial is taking place with a <a href="https://blog.google/products/chrome/privacy-sustainability-and-the-importance-of-and/#jump-content:~:text=The%20initial%20testing%20of%20FLoC">small percentage of users, and only in specific geographical regions</a>. <strong>Your browser may not be included.</strong></p>
             
       <p>This browser's FLoC cohort ID is... <span id="cohort-id"></span></p>      
       <p>This browser's FLoC cohort version is... <span id="cohort-version"></span></p>      
       <p id="completion-time"></p>      
       
       <p id="find-out-more">Find out more:<br>
+• <a href="https://floc.glitch.me">FLoC demo: for use with browser flags</a><br>
+• <a href="https://floc-ot-header.glitch.me">FLoC demo: using origin trial token in HTTP header</a><br>
 • <a href="https://developer.chrome.com/blog/floc/">How to take part in the FLoC origin trial</a><br>
 • <a href="https://web.dev/floc">What is Federated Learning of Cohorts (FLoC)?</a></p>
     
