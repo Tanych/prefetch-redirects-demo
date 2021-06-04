@@ -1,22 +1,21 @@
-# Federated Learning of Cohorts (FLoC) demo
+# FLoC demo providing an origin trial token in a meta tag
 
-Simple demo of the FLoC APIs, one of the [Privacy Sandbox](https://web.dev/digging-into-the-privacy-sandbox/) proposals.
+Simple demo of FLoC providing an origin trial token in a meta tag.
 
-See [What is Federated Learning of Cohorts (FLoC)?](web.dev/floc) for more information.
+FLoC is one of the [Privacy Sandbox](https://web.dev/digging-into-the-privacy-sandbox/) proposals.
 
 
-
-# Comments and suggestions
+## Comments and suggestions
 
 If you find bugs with this demo or would like to suggest changes, please message [@sw12](https//twitter.com/sw12).
 
 
-# Find out more
+## Find out more
 
-For more information see [Payment and address form best practices](https://web.dev/payment-and-address-form-best-practices).
+See [What is FLoC)?](web.dev/floc) for more information.
 
 
-# License
+## License
 
 Copyright 2021 Google, Inc.
 
