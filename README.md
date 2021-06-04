@@ -12,7 +12,7 @@ If you find bugs with this demo or would like to suggest changes, please message
 
 ## Find out more
 
-See [What is FLoC)?](web.dev/floc) for more information.
+See [What is FLoC?](web.dev/floc) for more information.
 
 
 ## License
