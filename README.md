@@ -1,9 +1,6 @@
-# FLoC demo providing an origin trial token in a meta tag
+# Chrome origin trial token in header
 
-Simple demo of FLoC providing an origin trial token in a meta tag.
-
-FLoC is one of the [Privacy Sandbox](https://web.dev/digging-into-the-privacy-sandbox/) proposals.
-
+This page includes a script from a different origin which accesses a Chrome origin trial feature.
 
 ## Comments and suggestions
 
@@ -12,7 +9,7 @@ If you find bugs with this demo or would like to suggest changes, please message
 
 ## Find out more
 
-See [What is FLoC?](web.dev/floc) for more information.
+See [Getting started with Chrome's origin trials](https://developer.chrome.com/blog/origin-trials/) for more information.
 
 
 ## License
