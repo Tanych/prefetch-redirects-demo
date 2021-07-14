@@ -33,6 +33,7 @@ p {
 
 p#find-out-more {
   border-top: 1px solid #ccc;
+  line-height: 2em;
   margin: 60px 0 0 0;
   padding: 10px 0 0 0;
 }
