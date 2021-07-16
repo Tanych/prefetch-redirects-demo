@@ -17,8 +17,10 @@ div#log {
   background-color: #eee;
   border: 1px solid #ccc;
   border-radius: 5px;
+  color: #444;
   font-family: Roboto Mono, Consolas, monospace;
-  padding: 10px;
+  line-height: 2em;
+  padding: 0 10px;
   white-space: pre-wrap;
 }
 
