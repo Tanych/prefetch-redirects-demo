@@ -13,6 +13,15 @@ body {
   margin: 10px 15px 0 15px;
 }
 
+div#log {
+  background-color: #eee;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Roboto Mono, Consolas, monospace;
+  padding: 10px;
+  white-space: pre-wrap;
+}
+
 h1 {
   border-bottom: 1px solid #ccc;
   font-size: 28px;
