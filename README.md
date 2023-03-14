@@ -1,20 +1,11 @@
-# Chrome origin trial token in header
+# User-Agent Reduction Deprecation Origin Trial Third-party Demo Site
 
-This page includes a script from a different origin which accesses a Chrome origin trial feature.
-
-## Comments and suggestions
-
-If you find bugs with this demo or would like to suggest changes, please message [@sw12](https//twitter.com/sw12).
+The purpose of this site is to show a simple demonstration of the [User-Agent Reduction Deprecation Origin Trial](https://developer.chrome.com/origintrials/#/view_trial/2608710084154359809).
 
 
-## Find out more
+# License
 
-See [Getting started with Chrome's origin trials](https://developer.chrome.com/blog/origin-trials/) for more information.
-
-
-## License
-
-Copyright 2021 Google, Inc.
+Copyright 2023 Google, Inc.
 
 Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at
 
