@@ -30,7 +30,18 @@ body {
   margin: 10px 15px 0 15px;
 }
 
-div#log {
+div#log  {
+  background-color: #eeeeee;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  color: #444444;
+  font-family: Roboto Mono, Consolas, monospace;
+  line-height: 2em;
+  padding: 0 10px;
+  white-space: pre-wrap;
+}
+
+div#sublog  {
   background-color: #eeeeee;
   border: 1px solid #cccccc;
   border-radius: 5px;
