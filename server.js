@@ -42,6 +42,7 @@ app.use(function (req, res, next) {
       "Strict-Transport-Security",
       "max-age=63072000; includeSubDomains; preload"
     );
+    res.set("Set-Cookie", "key=main");
     res.set("Accept-CH", 'sec-ch-ua-platform-version');
     res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")');
     //res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://*.glitch.me/")');
