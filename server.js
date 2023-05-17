@@ -23,21 +23,23 @@ fastify.get("/", function(request, reply) {
   const fileContents = fs.createReadStream('index.html', 'utf8');
    reply.headers({
     "Accept-CH": "sec-ch-ua-platform-version",
+    "Access-Control-Allow-Origin": "*",
     "Permissions-Policy": 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")',
   });
   reply.type("text/html").send(fileContents);
 });
 
-fastify.get("/ua", function(request, reply) {
-  const fs = require('fs');
-  const fileContents = fs.createReadStream('index.html', 'utf8');
-   reply.headers({
+fastify.post("/accept_ch", function(request, reply) {
+  var user = request.body
+  reply.headers({
     "Accept-CH": "sec-ch-ua-platform-version",
-    "Permissions-Policy": 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")',
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+    "Content-Type": "text/html; charset=UTF-8",
   });
-  reply.type("text/html").send(fileContents);
+  
+  reply.send(request.headers["user-agent"] + ", request body:" + user);
 });
-
 
 // Run the server and report out to the logs
 fastify.listen(process.env.PORT, function(err, address) {
