@@ -24,17 +24,20 @@ fastify.get("/", function(request, reply) {
    reply.headers({
     "Accept-CH": "sec-ch-ua-platform-version",
     "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+    "Access-Control-Allow-Headers": "*",
     "Permissions-Policy": 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")',
   });
   reply.type("text/html").send(fileContents);
 });
 
-fastify.post("/accept_ch", function(request, reply) {
+fastify.get("/accept_ch", function(request, reply) {
   var user = request.body
   reply.headers({
     "Accept-CH": "sec-ch-ua-platform-version",
     "Access-Control-Allow-Origin": "*",
     "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+    "Access-Control-Allow-Headers": "*",
     "Content-Type": "text/html; charset=UTF-8",
   });
   
