@@ -1,6 +1,4 @@
-# User-Agent Reduction Deprecation Origin Trial Third-party Demo Site
-
-The purpose of this site is to show a simple demonstration of the [User-Agent Reduction Deprecation Origin Trial](https://developer.chrome.com/origintrials/#/view_trial/2608710084154359809).
+# User-Agent Client Hint Site
 
 
 # License
