@@ -28,6 +28,16 @@ fastify.get("/", function(request, reply) {
   reply.type("text/html").send(fileContents);
 });
 
+fastify.get("/ua", function(request, reply) {
+  const fs = require('fs');
+  const fileContents = fs.createReadStream('index.html', 'utf8');
+   reply.headers({
+    "Accept-CH": "sec-ch-ua-platform-version",
+    "Permissions-Policy": 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")',
+  });
+  reply.type("text/html").send(fileContents);
+});
+
 
 // Run the server and report out to the logs
 fastify.listen(process.env.PORT, function(err, address) {
