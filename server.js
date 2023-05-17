@@ -23,9 +23,9 @@ fastify.get("/", function(request, reply) {
   const fileContents = fs.createReadStream('index.html', 'utf8');
    reply.headers({
     "Accept-CH": "sec-ch-ua-platform-version",
-    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Origin": "https://uach-c2.glitch.me/, https://uach-c.glitch.me/",
     "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
-    "Access-Control-Allow-Headers": "*",
+    "Access-Control-Allow-Headers": "Content-Type, X-Requested-With, Accept, Accept-Encoding, Accept-Language, Origin, Cache-Control",
     "Permissions-Policy": 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")',
   });
   reply.type("text/html").send(fileContents);
@@ -35,9 +35,9 @@ fastify.get("/accept_ch", function(request, reply) {
   var user = request.body
   reply.headers({
     "Accept-CH": "sec-ch-ua-platform-version",
-    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Origin": "https://uach-c2.glitch.me/, https://uach-c.glitch.me/",
     "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
-    "Access-Control-Allow-Headers": "*",
+    "Access-Control-Allow-Headers": "Content-Type, x-requested-with, Accept, Accept-Encoding, Accept-Language, Origin, Cache-Control",
     "Content-Type": "text/html; charset=UTF-8",
   });
   
