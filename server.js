@@ -84,6 +84,10 @@ app.get("/get_to_main", (req, res) => {
   });
 });
 
+app.get("/iframe", (req, res) => {
+  res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-full');
+  res.render('iframe');
+});
 
 // // Require the fastify framework and instantiate it
 // const fastify = require("fastify")({
