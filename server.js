@@ -86,7 +86,7 @@ app.get("/get_to_main", (req, res) => {
 
 app.get("/iframe", (req, res) => {
   res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-full');
-  res.set("Origin-Trial", "Ala9FSyynJajEjG+ViwV0EPfBKUK2bxh/FznF2UQHAagmIKGoj/qJNsD2g5C1vpDyj19o8dkxHmTxGXbZh5nrQwAAABseyJvcmlnaW4iOiJodHRwczovL3VhY2gtbWFpbi5nbGl0Y2gubWU6NDQzIiwiZmVhdHVyZSI6IlNlbmRGdWxsVXNlckFnZW50QWZ0ZXJSZWR1Y3Rpb24iLCJleHBpcnkiOjE2ODQ4ODYzOTl9");
+  res.set("Origin-Trial", "AvPT+RHL+ZaBe5S1+F5ewpfRNNlHmoKmFq0MB49OREXogWyVQ9jjJlTyvsPBcovKZszoHyihuHDEJrDBKehshQkAAABseyJvcmlnaW4iOiJodHRwczovL3VhY2gtbWFpbi5nbGl0Y2gubWU6NDQzIiwiZmVhdHVyZSI6IlNlbmRGdWxsVXNlckFnZW50QWZ0ZXJSZWR1Y3Rpb24iLCJleHBpcnkiOjE2OTU1MTM1OTl9");
   res.render('iframe');
 });
 
