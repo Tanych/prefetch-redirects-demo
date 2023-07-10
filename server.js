@@ -92,10 +92,10 @@ app.get("/iframe", (req, res) => {
 
 app.get("/redirect", (req, res) => {
   res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-bitness');
-  res.redirect(301, 'redirect-second');
+  res.redirect(301, 'redirect-blank');
 });
 
-app.get("/redirect-second", (req, res) => {
+app.get("/redirect-blank", (req, res) => {
   //res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-full');
   res.render('blank');
 });
@@ -105,6 +105,13 @@ app.get("/critical-ch", (req, res) => {
   res.set("Critical-CH", 'sec-ch-ua-platform-version');
   res.render('blank');
 });
+
+app.get("/redirect-critical-ch", (req, res) => {
+  res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-bitness');
+  res.set("Critical-CH", 'sec-ch-ua-platform-version');
+  res.redirect(301, 'redirect-blank');
+});
+
 
 // // Require the fastify framework and instantiate it
 // const fastify = require("fastify")({
