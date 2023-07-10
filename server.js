@@ -43,8 +43,8 @@ app.use(function (req, res, next) {
       "max-age=63072000; includeSubDomains; preload"
     );
     res.set("Set-Cookie", "key=main");
-    res.set("Accept-CH", 'sec-ch-ua-platform-version');
-    res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")');
+    // res.set("Accept-CH", 'sec-ch-ua-platform-version');
+    // res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")');
     //res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://*.glitch.me")');
     return next();
   }
@@ -88,6 +88,22 @@ app.get("/iframe", (req, res) => {
   res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-full');
   res.set("Origin-Trial", "AvPT+RHL+ZaBe5S1+F5ewpfRNNlHmoKmFq0MB49OREXogWyVQ9jjJlTyvsPBcovKZszoHyihuHDEJrDBKehshQkAAABseyJvcmlnaW4iOiJodHRwczovL3VhY2gtbWFpbi5nbGl0Y2gubWU6NDQzIiwiZmVhdHVyZSI6IlNlbmRGdWxsVXNlckFnZW50QWZ0ZXJSZWR1Y3Rpb24iLCJleHBpcnkiOjE2OTU1MTM1OTl9");
   res.render('iframe');
+});
+
+app.get("/redirect", (req, res) => {
+  res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-bitness');
+  res.redirect(301, 'redirect-second');
+});
+
+app.get("/redirect-second", (req, res) => {
+  //res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-full');
+  res.render('blank');
+});
+
+app.get("/critical-ch", (req, res) => {
+  res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-bitness');
+  res.set("Critical-CH", 'sec-ch-ua-platform-version');
+  res.render('blank');
 });
 
 // // Require the fastify framework and instantiate it
