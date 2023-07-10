@@ -38,11 +38,12 @@ app.use(function (req, res, next) {
 
   // Set the HSTS header if we're already on HTTPS
   if (req.secure) {
-    res.set(
-      "Strict-Transport-Security",
-      "max-age=63072000; includeSubDomains; preload"
-    );
+    // res.set(
+    //   "Strict-Transport-Security",
+    //   "max-age=63072000; includeSubDomains; preload"
+    // );
     res.set("Set-Cookie", "key=main");
+    res.set("Clear-Site-Data", );
     // res.set("Accept-CH", 'sec-ch-ua-platform-version');
     // res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")');
     //res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://*.glitch.me")');
@@ -96,7 +97,7 @@ app.get("/redirect", (req, res) => {
 });
 
 app.get("/redirect-blank", (req, res) => {
-  //res.set("Accept-CH", 'sec-ch-ua-platform-version, sec-ch-ua-full');
+  res.set("Accept-CH", 'sec-ch-ua-full-version-list');
   res.render('blank');
 });
 
