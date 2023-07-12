@@ -2,16 +2,21 @@
 SPDX-License-Identifier: Apache-2.0 -->
 
 <!DOCTYPE html>
-<html lang="en">
-  
-  <head>
-    
-    <meta charset="utf-8">
-  </head>
+<html>
+<body>
 
-  <body>
+<h1>The Window Object</h1>
+<h2>The open() Method</h2>
 
-    This is the blank page.
-  </body>
+<p>Click the button to open a new browser window.</p>
 
+<button onclick="myFunction()">Try it</button>
+
+<script>
+function myFunction() {
+  window.open("https://www.w3schools.com", "testWindow", "height=200,width=200,fullscreen=yes");
+}
+</script>
+
+</body>
 </html>

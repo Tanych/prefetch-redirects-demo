@@ -113,6 +113,9 @@ app.get("/redirect-critical-ch", (req, res) => {
   res.redirect(301, 'redirect-blank');
 });
 
+app.get("/blank", (req, res) => {
+  res.render('blank');
+});
 
 // // Require the fastify framework and instantiate it
 // const fastify = require("fastify")({
