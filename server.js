@@ -43,6 +43,7 @@ app.use(function (req, res, next) {
       "max-age=63072000; includeSubDomains; preload"
     );
     res.set("Set-Cookie", "key=main");
+    res.set("Content-Security-Policy", "frame-ancestors 'self' https://www.example.org");
     //res.set("X-Frame-Options", "SAMEORIGIN");
     // res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://uach-c2.glitch.me/" "https://uach-c.glitch.me/")');
     //res.set("Permissions-Policy", 'ch-ua-platform-version=(self "https://*.glitch.me")');
