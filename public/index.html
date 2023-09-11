@@ -15,13 +15,21 @@ SPDX-License-Identifier: Apache-2.0 -->
 
   <body>
 
-    This is the main site:
-    <iframe src="https://uach-main.glitch.me/iframe">
-    </iframe>
-    
-    <div>
-    <a href="https://glitch.com/edit/#!/uach-main" target="_blank">See the demo code uach-main</a>. 
-    </div>
+    <form name="transferForm" action="/" method="POST">
+          <div class="box">
+          <h1>BANK XYZ - Confirm Transfer</h1>
+          <p>
+          Do You want to confirm a transfer of <b>$1,000,000</b> to 🤖 ?
+          </p>
+          <label>
+              <input type="hidden" name="amount" value="" />
+              <input type="hidden" name="account" value="" />
+              <input type="hidden" name="antiCsrf" value="" />
+              <input type="submit" class="button" value="Transfer Money" />
+          </label>
+
+          </div>
+    </form>
   </body>
 
 </html>
