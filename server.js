@@ -89,7 +89,7 @@ app.get(['/redirect-a-yes-b-no', '/redirect-a-yes-b-no.html'], (req, res) => {
   res.redirect(301, 'https://example.com');
 });
 
-app.get(['/redirect-a-yes-b-yes', '/redirect-a-yes-a1-yes.html'], (req, res) => {
+app.get(['/redirect-a-yes-b-yes', '/redirect-a-yes-b-yes.html'], (req, res) => {
 
   res.set('Accept-CH', "Sec-Ch-Ua-Full-Version-List");
   res.set("Set-Cookie", "abc=redirect-a-yes-a1-no; SameSite=Lax; Secure");
