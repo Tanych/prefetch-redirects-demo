@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Content-Language metric demo</title>
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script
+      type="text/javascript"
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"
+    ></script>
+    <style>
+      body {
+        background-color: #eee;
+      }
+
+      .main {
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+        align-items: center;
+        background-color: #f6f6f6;
+      }
+
+      .one {
+        width: 270px;
+        background-color: #000;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+          0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      }
+
+      .two {
+        width: 270px;
+        background-color: #fff;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+          0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      }
+
+      .round {
+        border-radius: 50%;
+        background-color: #eee;
+        width: 33px;
+        height: 33px;
+        margin-bottom: -10px;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .name {
+        font-size: 22px;
+        color: #464e56;
+        font-weight: 600;
+        text-align: left;
+      }
+
+      .quote2 {
+        font-size: 12px;
+        font-weight: 500;
+        color: #868e94;
+        text-align: left;
+      }
+
+      .imgfix {
+        align-content: center;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: relative;
+        top: 2px;
+      }
+    </style>
+  </head>
+  <body oncontextmenu="return false" class="snippet-body">
+    <div class="main">
+      <div class="row">
+        <div class="col-md-4">
+          <div
+            class=""
+            onclick="window.open('https://lang-header.glitch.me/content-lang-iframe-different','content-lang-iframe-different');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/external-flatart-icons-outline-flatarticons/344/external-book-communication-and-media-flatart-icons-outline-flatarticons.png"
+                    width="23"
+                    class="imgfix"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">iframe: Different Content-Language</h3>
+                <p class="quote2">
+                  Testing parent and child frame with different Content-Language
+                  value.
+                </p>
+              </div>
+              <div
+                class="d-flex justify-content-start px-3 align-items-center"
+              ></div>
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="pt-2"
+            onclick="window.open('https://lang-header.glitch.me/content-lang-iframe-same','content-lang-iframe-same');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/external-smashingstocks-flat-smashing-stocks/344/external-book-education-smashingstocks-flat-smashing-stocks-4.png"
+                    width="23"
+                    class="imgfix"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">iframe: Same Content-Language</h3>
+                <p class="quote2">
+                  Testing both parent and child frame with same Content-Language
+                  value.
+                </p>
+              </div>
+              <div
+                class="d-flex justify-content-start px-3 align-items-center"
+              ></div>
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div
+            class=""
+            onclick="window.open('https://lang-header.glitch.me/content-lang-match-any','content-lang-match-any');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/external-flatart-icons-flat-flatarticons/344/external-book-school-and-learning-flatart-icons-flat-flatarticons-1.png"
+                    width="23"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">Content-Language match any</h3>
+                <p class="quote2">
+                  Testing Content-Language response header match any
+                  Accept-Language.
+                </p>
+              </div>
+              <div
+                class="d-flex justify-content-start px-3 align-items-center"
+              ></div>
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="pt-2"
+            onclick="window.open('https://lang-header.glitch.me/content-lang-wildcard','content-lang-wildcard');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/cute-clipart/344/book.png"
+                    width="23"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">Content-Language wildcard</h3>
+                <p class="quote2">
+                  Testing Content-Language response header with wildcard(*).
+                </p>
+              </div>
+              <div
+                class="d-flex justify-content-start px-3 align-items-center"
+              ></div>
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div
+            class=""
+            onclick="window.open('https://lang-header.glitch.me/content-lang-html-lang','content-lang-html-lang');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/344/external-html-computer-science-flaticons-lineal-color-flat-icons.png"
+                    width="23"
+                    class="imgfix"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">Content-Language with html lang</h3>
+                <p class="quote2">
+                  Testing html document with html lang tag value.
+                </p>
+              </div>
+              <div
+                class="d-flex justify-content-start px-3 align-items-center"
+              ></div>
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="pt-2"
+            onclick="window.open('https://lang-header.glitch.me/content-lang-xml-lang','content-lang-xml-lang');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/344/external-xml-advertising-agency-flaticons-lineal-color-flat-icons.png"
+                    width="23"
+                    class="imgfix"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">Content-Language with xml:lang</h3>
+                <p class="quote2">
+                  Testing html document with xml:lang tag value.
+                </p>
+              </div>
+              <div
+                class="d-flex justify-content-start px-3 align-items-center"
+              ></div>
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class=""></div>
+          
+          <div
+            class="pt-2"
+            onclick="window.open('https://prefetch-redirects.glitch.me/redirect-a-yes-a1-yes.html','redirect-a-yes-a1-yes');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/external-flatart-icons-flat-flatarticons/344/external-book-communication-and-media-flatart-icons-flat-flatarticons.png"
+                    width="23"
+                    class="imgfix"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">eTLD+1 Origin With Cookies</h3>
+                <p class="quote2">
+                  Testing prefetch redirect, the eTLD+1 redirect location URL has cookies.
+                </p>
+              </div>
+              <div
+                class="d-flex justify-content-start px-3 align-items-center"
+              ></div>
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-md-4">
+           <div class=""></div>
+
+          <div
+            class="pt-2"
+            onclick="window.open('https://prefetch-redirects.glitch.me/redirect-a-yes-b-yes.html','redirect-a-yes-b-yes');"
+            style="cursor: pointer"
+          >
+            <div class="two">
+              <div class="d-flex justify-content-end px-3 pt-1"></div>
+              <div class="px-3">
+                <div class="round">
+                  <img
+                    src="https://img.icons8.com/nolan/344/book.png"
+                    width="23"
+                    class="imgfix"
+                  />
+                </div>
+              </div>
+              <div class="px-3 pt-3">
+                <h3 class="name">Cross Origin With Cookies</h3>
+                <p class="quote2">
+                  Testing prefetch redirect, the redirect location URL has cookies.
+                </p>
+              </div>
+
+              <div
+                class="d-flex justify-content-between px-3 align-items-center pb-3"
+              >
+                <div
+                  class="d-flex justify-content-start align-items-center"
+                ></div>
+                <div class="d-flex justify-content-end"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
