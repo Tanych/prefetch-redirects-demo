@@ -1,35 +1,63 @@
-<!-- Copyright 2021 Google LLC.
-SPDX-License-Identifier: Apache-2.0 -->
-
 <!DOCTYPE html>
 <html lang="en">
+<head>    
+  <meta charset="utf-8">
+  <title>Prefetch example</title>
+  <link id="favicon" rel="icon" href="https://glitch.com/favicon.ico" type="image/x-icon" />
+</head>
+<body>
   
-  <head>
-    
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-      
+  <h1>Start page</h1>
 
-  </head>
+  <p><a href="redirect-a-yes-a1-no.html">This link redirect within eTLD + 1, source has cookies while destination doesn't.</a></p>
+  <p><a href="redirect-a-yes-a1-yes.html">This link redirect within eTLD + 1, source has cookies while destination also has.</a></p>
+  <p><a href="redirect-a-yes-b-no.html">This link redirect cross origin, source has cookies while destination doesn't.</a></p>
+  <p><a href="redirect-a-yes-b-yes.html">This link redirect cross origin, source has cookies while destination also has.</a></p>
 
-  <body>
+  <hr>
 
-    <form name="transferForm" action="/" method="POST">
-          <div class="box">
-          <h1>Confirm Transfer</h1>
-          <p>
-          Do You want to confirm a transfer of <b>$1,000,000</b> to 🤖 ?
-          </p>
-          <label>
-              <input type="hidden" name="amount" value="" />
-              <input type="hidden" name="account" value="" />
-              <input type="hidden" name="antiCsrf" value="" />
-              <input type="submit" class="button" value="Transfer Money" />
-          </label>
+  <pre id="output1"></pre>
+  <pre id="output2"></pre>
 
-          </div>
-    </form>
-  </body>
+  <hr>
 
+  <p><a href="https://glitch.com/edit/#!/prerender-demos">View the code on Glitch</a></p>
+
+  <script>
+    function trackAction(selector, actionName, args) {
+      document.querySelector(selector).textContent = `${actionName}: ${JSON.stringify(args, 0, 2).replaceAll('\\"','"')}`;
+    }
+    function addSpeculationRules() {
+      const specScript = document.createElement("script");
+      specScript.id = "speculationrules";
+      specScript.type = "speculationrules";
+      specScript.textContent = `
+        {
+          "prefetch": [
+            {
+              "source": "list",
+              "urls": ["redirect-a-yes-a1-no.html", "redirect-a-yes-a1-yes.html", "redirect-a-yes-b-no.html", "redirect-a-yes-b-yes.html"]
+            }
+          ]
+        }`;
+      document.body.appendChild(specScript);
+    }
+    if (!('supports' in HTMLScriptElement && HTMLScriptElement.supports('speculationrules'))) {
+      trackAction('#output1', 'Speculation Rules supported on your browser', 'false');
+    } else {
+      trackAction('#output1', 'Speculation Rules supported on your browser', 'true');
+      addSpeculationRules();
+      trackAction('#output2', 'Added speculationrules', document.querySelector('#speculationrules').text.replaceAll('\n','').replace(/  +/g,' '));
+    }
+    window.addEventListener('pageshow', (event) => {
+      // on bfcache restore, reinitialise the speculation rules to force another prerender
+      const navigationType = performance.getEntriesByType('navigation')[0].type;
+      if (event.persisted || navigationType == 'back_forward' ) {
+        document.querySelector('#speculationrules')?.remove();
+        addSpeculationRules();
+        trackAction('#output2', 'Page reactivated: re-added speculationrules', document.querySelector('#speculationrules').text.replaceAll('\n','').replace(/  +/g,' '));
+      }
+    });
+  </script>
+</body>
 </html>
