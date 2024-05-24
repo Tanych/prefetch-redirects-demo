@@ -1,1 +1,1 @@
-x-frame-options CORS target sites
+prefetch-redirects demo
