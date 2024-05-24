@@ -96,6 +96,6 @@ app.get(['/redirect-a-yes-b-yes', '/redirect-a-yes-b-yes.html'], (req, res) => {
 
   res.set('Accept-CH', "Sec-Ch-Ua-Full-Version-List");
   res.set("Set-Cookie", "abc=redirect-a-yes-a1-no; SameSite=Lax; Secure");
-  res.redirect(301, 'https://www.google.com');
+  res.redirect(301, 'https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiF9cn7wqCGAxWJDXsHHTsxDG8YABAAGgJ0bQ&ase=2&gclid=Cj0KCQjwjLGyBhCYARIsAPqTz1_0ZyCf22kPjYLxOeD_WltXWH25RCUuqLDF3v5Fwq_Qjn9r9acQbTYaAj3fEALw_wcB&ohost=www.google.co.jp&cid=CAESVeD2DuVsjAuVrtk3dWbB99_Js_glaz765ZsklonNri9E54D7WdMqI3CjHnxAiNG3-5DvgxM0HWt4ZNhkO6W7Hs-qy08LcJhSe2BRjUGngpnXGahHRhg&sig=AOD64_0UzLKd0_n9xBxEC5q2QWAUoj7VDA&q&nis=4&adurl&ved=2ahUKEwjKq8T7wqCGAxXEbPUHHQ8jAc4Q0Qx6BAgGEAE');
   //res.redirect(301, 'https://prefetch-redirects-a.glitch.me/redirect-a-yes-b-yes.html');
 });
