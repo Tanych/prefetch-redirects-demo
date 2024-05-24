@@ -73,6 +73,7 @@ app.get(['/redirect-a-yes-a1-no', '/redirect-a-yes-a1-no.html'], (req, res) => {
   res.set('Accept-CH', "Sec-Ch-Ua-Full-Version-List");
   res.set("Set-Cookie", "abc=redirect-a-yes-a1-no; SameSite=Lax; Secure");
   res.redirect(301, 'https://prefetch-redirects-dst.glitch.me/no-cookies.html');
+  //res.redirect(301, 'https://prefetch-redirects-a.glitch.me/redirect-a-yes-a1-no.html');
 });
 
 app.get(['/redirect-a-yes-a1-yes', '/redirect-a-yes-a1-yes.html'], (req, res) => {
@@ -80,6 +81,7 @@ app.get(['/redirect-a-yes-a1-yes', '/redirect-a-yes-a1-yes.html'], (req, res) =>
   res.set('Accept-CH', "Sec-Ch-Ua-Full-Version-List");
   res.set("Set-Cookie", "abc=redirect-a-yes-a1-no; SameSite=Lax; Secure");
   res.redirect(301, 'https://prefetch-redirects-dst.glitch.me/has-cookies.html');
+  //res.redirect(301, 'https://prefetch-redirects-a.glitch.me/redirect-a-yes-a1-yes.html');
 });
 
 app.get(['/redirect-a-yes-b-no', '/redirect-a-yes-b-no.html'], (req, res) => {
@@ -87,11 +89,13 @@ app.get(['/redirect-a-yes-b-no', '/redirect-a-yes-b-no.html'], (req, res) => {
   res.set('Accept-CH', "Sec-Ch-Ua-Full-Version-List");
   res.set("Set-Cookie", "abc=redirect-a-yes-a1-no; SameSite=Lax; Secure");
   res.redirect(301, 'https://example.com');
+  //res.redirect(301, 'https://prefetch-redirects-a.glitch.me/redirect-a-yes-b-no.html');
 });
 
 app.get(['/redirect-a-yes-b-yes', '/redirect-a-yes-b-yes.html'], (req, res) => {
 
   res.set('Accept-CH', "Sec-Ch-Ua-Full-Version-List");
   res.set("Set-Cookie", "abc=redirect-a-yes-a1-no; SameSite=Lax; Secure");
-  res.redirect(301, 'https://support.google.com');
+  res.redirect(301, 'https://www.google.com');
+  //res.redirect(301, 'https://prefetch-redirects-a.glitch.me/redirect-a-yes-b-yes.html');
 });
